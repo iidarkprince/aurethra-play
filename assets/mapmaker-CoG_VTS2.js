@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./main-SbspC-BC.js","./materials-CBK-_t3d.js","./mapLibrary-Bwz9-z0Z.js","./terrain-BabxRaZe.js","./main-mRNvEgGK.css"])))=>i.map(i=>d[i]);
+import{n as e,t}from"./preload-helper-BewMJvLu.js";e().then(()=>t(()=>import(`./main-SbspC-BC.js`),__vite__mapDeps([0,1,2,3,4]),import.meta.url));
