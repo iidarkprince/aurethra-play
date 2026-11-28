@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./main-BRZPpHyO.js","./questLibrary-Cm3C64r4.js","./mapLibrary-Bwz9-z0Z.js","./materials-CBK-_t3d.js","./look-CzxaDQMc.js","./main-AQSFpNz6.css"])))=>i.map(i=>d[i]);
-import{n as e,t}from"./preload-helper-BewMJvLu.js";e().then(()=>t(()=>import(`./main-BRZPpHyO.js`),__vite__mapDeps([0,1,2,3,4,5]),import.meta.url));
