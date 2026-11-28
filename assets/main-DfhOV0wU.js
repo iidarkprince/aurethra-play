@@ -1,5 +1,5 @@
-import{A as e,Kr as t,M as n,O as r,Sn as i,c as a,d as o,f as s,g as c,h as l,i as u,j as d,l as f,ln as ee,m as p,n as m,nn as te,on as h,p as ne,qr as g,r as re,rn as ie,t as ae,tn as oe,u as se,vn as ce,yn as _}from"./questLibrary-EEn0tLMJ.js";import{E as le,G as ue,S as v,_ as de,l as fe,n as y,x as b,y as pe}from"./mapLibrary-c6pD_xxg.js";var x=document.getElementById(`questmaker`);for(let e of y())try{le(fe(e))}catch{}var S=m().filter(e=>!ae().includes(e.id)),C=re(),w=S[0]?{mine:!0,id:S[0].id}:null,T=0,E=pe().map(e=>{try{return{id:e,name:b(e).name}}catch{return null}}).filter(Boolean);for(let e of y())E.push({id:e.id,name:`${e.name} (your map)`});var D=Object.keys(de).sort(),O=Object.keys(ue),me=Object.keys(t),k=()=>w?.mine?S.find(e=>e.id===w.id)??null:null,A=()=>w?w.mine?k()?p(k()):null:g.find(e=>e.id===w.id)??null:null,j=()=>`${w?.id}#${T}`;function M(){let e=k();if(e)return e.steps[T]?.scene??null;let t=C[j()];return t&&(t.beats.length||t.walkUp===!1||t.lead===!1)?t:null}function N(e){let t=k();t?(t.steps[T]&&(t.steps[T].scene=e??void 0),F()):(C[j()]=e?{...e,updatedAt:Date.now()}:{beats:[],updatedAt:Date.now()},f(C))}var P=0;function F(){let e=k();e&&(e.updatedAt=Date.now()),clearTimeout(P),P=window.setTimeout(()=>a(S),250)}var I=e=>String(e??``).replace(/[&<>"]/g,e=>({"&":`&amp;`,"<":`&lt;`,">":`&gt;`,'"':`&quot;`})[e]),he=(e,t,n)=>`<option value="${I(e)}"${String(n??``)===e?` selected`:``}>${I(t)}</option>`,L=(e,t,n=``,r=`str`)=>`<input type="text" data-k="${e}" data-t="${r}" value="${I(t)}" placeholder="${I(n)}">`,R=(e,t,n=``)=>`<input type="number" data-k="${e}" data-t="num" value="${t??``}" placeholder="${I(n)}">`,z=(e,t,n=4,r=``)=>`<textarea data-k="${e}" data-t="lines" rows="${n}" placeholder="${I(r)}">${I((t??[]).join(`
-`))}</textarea>`,B=(e,t,n)=>`<label class="chk"><input type="checkbox" data-k="${e}" data-t="bool"${t?` checked`:``}> ${I(n)}</label>`,V=(e,t,n,r=`str`)=>`<select data-k="${e}" data-t="${r}">${n.map(([e,n])=>he(e,n,t)).join(``)}</select>`;function H(){let e=k(),t=A();t&&T>=t.steps.length&&(T=t.steps.length-1),x.innerHTML=`
+import{A as e,Jr as t,M as n,O as r,Sn as i,c as a,d as o,f as s,g as c,h as l,i as u,j as d,l as f,ln as ee,m as p,n as m,nn as te,on as h,p as ne,qr as g,r as re,rn as ie,t as ae,tn as oe,u as se,vn as ce,yn as _}from"./questLibrary-DJy5XVPD.js";import{E as le,G as ue,S as v,_ as de,l as fe,n as y,x as b,y as pe}from"./mapLibrary-c6pD_xxg.js";var x=document.getElementById(`questmaker`);for(let e of y())try{le(fe(e))}catch{}var S=m().filter(e=>!ae().includes(e.id)),C=re(),w=S[0]?{mine:!0,id:S[0].id}:null,T=0,E=pe().map(e=>{try{return{id:e,name:b(e).name}}catch{return null}}).filter(Boolean);for(let e of y())E.push({id:e.id,name:`${e.name} (your map)`});var D=Object.keys(de).sort(),O=Object.keys(ue),me=Object.keys(g),k=()=>w?.mine?S.find(e=>e.id===w.id)??null:null,A=()=>w?w.mine?k()?p(k()):null:t.find(e=>e.id===w.id)??null:null,j=()=>`${w?.id}#${T}`;function M(){let e=k();if(e)return e.steps[T]?.scene??null;let t=C[j()];return t&&(t.beats.length||t.walkUp===!1||t.lead===!1)?t:null}function N(e){let t=k();t?(t.steps[T]&&(t.steps[T].scene=e??void 0),F()):(C[j()]=e?{...e,updatedAt:Date.now()}:{beats:[],updatedAt:Date.now()},f(C))}var P=0;function F(){let e=k();e&&(e.updatedAt=Date.now()),clearTimeout(P),P=window.setTimeout(()=>a(S),250)}var I=e=>String(e??``).replace(/[&<>"]/g,e=>({"&":`&amp;`,"<":`&lt;`,">":`&gt;`,'"':`&quot;`})[e]),he=(e,t,n)=>`<option value="${I(e)}"${String(n??``)===e?` selected`:``}>${I(t)}</option>`,L=(e,t,n=``,r=`str`)=>`<input type="text" data-k="${e}" data-t="${r}" value="${I(t)}" placeholder="${I(n)}">`,R=(e,t,n=``)=>`<input type="number" data-k="${e}" data-t="num" value="${t??``}" placeholder="${I(n)}">`,z=(e,t,n=4,r=``)=>`<textarea data-k="${e}" data-t="lines" rows="${n}" placeholder="${I(r)}">${I((t??[]).join(`
+`))}</textarea>`,B=(e,t,n)=>`<label class="chk"><input type="checkbox" data-k="${e}" data-t="bool"${t?` checked`:``}> ${I(n)}</label>`,V=(e,t,n,r=`str`)=>`<select data-k="${e}" data-t="${r}">${n.map(([e,n])=>he(e,n,t)).join(``)}</select>`;function H(){let e=k(),n=A();n&&T>=n.steps.length&&(T=n.steps.length-1),x.innerHTML=`
     <aside class="side">
       <h1>Quest Maker</h1>
       <p class="links"><a href="./index.html">← Game</a> · <a href="./mapmaker.html">Map Maker</a> · <a href="./studio.html">Character Studio</a></p>
@@ -8,10 +8,10 @@ import{A as e,Kr as t,M as n,O as r,Sn as i,c as a,d as o,f as s,g as c,h as l,i
       ${S.length?S.map(e=>`<button class="item${w?.mine&&w.id===e.id?` cur`:``}" data-a="pick" data-id="${e.id}" data-mine="1">${I(e.title)}<small>${e.steps.length} step${e.steps.length>1?`s`:``} · from ${I(e.giver)}</small></button>`).join(``):`<p class="hint">None yet. Make one!</p>`}
       <h2>The game's quests</h2>
       <p class="hint">Give any of their steps a hand-made cutscene.</p>
-      <div class="scroll">${g.map(e=>`<button class="item small${!w?.mine&&w?.id===e.id?` cur`:``}" data-a="pick" data-id="${e.id}">${I(e.title)}${Object.keys(C).some(t=>t.startsWith(`${e.id}#`)&&C[t].beats.length)?` ✎`:``}</button>`).join(``)}</div>
+      <div class="scroll">${t.map(e=>`<button class="item small${!w?.mine&&w?.id===e.id?` cur`:``}" data-a="pick" data-id="${e.id}">${I(e.title)}${Object.keys(C).some(t=>t.startsWith(`${e.id}#`)&&C[t].beats.length)?` ✎`:``}</button>`).join(``)}</div>
     </aside>
-    <main class="mid">${e?ge(e):t?ve(t):`<p class="hint big">Make a new quest, or pick one of the game's to give its steps hand-made cutscenes.</p>`}</main>
-    <section class="anim">${t?ye(t):``}</section>`,t&&(we(),Q())}function ge(e){let t=e.steps[T];return`
+    <main class="mid">${e?ge(e):n?ve(n):`<p class="hint big">Make a new quest, or pick one of the game's to give its steps hand-made cutscenes.</p>`}</main>
+    <section class="anim">${n?ye(n):``}</section>`,n&&(we(),Q())}function ge(e){let t=e.steps[T];return`
     <div class="card">
       <div class="grid2">
         <label>Title ${L(`q.title`,e.title)}</label>
@@ -24,15 +24,15 @@ import{A as e,Kr as t,M as n,O as r,Sn as i,c as a,d as o,f as s,g as c,h as l,i
       <label>When it is done (closing lines) ${z(`q.closing`,e.closing,2,`Wren: "Thank you."`)}</label>
     </div>
     <div class="steps">${e.steps.map((e,t)=>`<button class="${t===T?`cur`:``}" data-a="step" data-i="${t}">${t+1}. ${I(e.goal)}</button>`).join(``)}<button data-a="addstep">+ step</button></div>
-    ${t?_e(t):``}`}function _e(e){let n=G(e.area)?.spots??[],r=e.kind;return`
+    ${t?_e(t):``}`}function _e(e){let t=G(e.area)?.spots??[],n=e.kind;return`
     <div class="card">
       <div class="row"><b>Step ${T+1}</b>
-        ${V(`s.kind`,r,se.map(e=>[e,{scene:`A scene: people talk`,choice:`A choice`,fight:`A fight`,bring:`Bring things`}[e]]))}
+        ${V(`s.kind`,n,se.map(e=>[e,{scene:`A scene: people talk`,choice:`A choice`,fight:`A fight`,bring:`Bring things`}[e]]))}
         <span class="grow"></span>
         <button data-a="up" title="Move earlier">↑</button><button data-a="down" title="Move later">↓</button><button data-a="delstep" class="danger">Delete step</button></div>
       <div class="grid2">
         <label>Where ${V(`s.area`,e.area,E.map(e=>[e.id,e.name]))}</label>
-        <label>At ${V(`s.spot`,e.spot??``,[[``,e.tile?`the tile you clicked (${e.tile.join(`, `)})`:`click the map below`],...n.map(e=>[e.id,`the ${e.id}`])])}</label>
+        <label>At ${V(`s.spot`,e.spot??``,[[``,e.tile?`the tile you clicked (${e.tile.join(`, `)})`:`click the map below`],...t.map(e=>[e.id,`the ${e.id}`])])}</label>
       </div>
       <div class="pickwrap"><canvas class="picker" width="10" height="10"></canvas><p class="hint">Click the map to set the place (pink). Gold: named spots. Grey: things in the way.</p></div>
       <div class="grid2">
@@ -47,14 +47,14 @@ import{A as e,Kr as t,M as n,O as r,Sn as i,c as a,d as o,f as s,g as c,h as l,i
       <h3>The place changes <small>(things set down while the step is open)</small></h3>
       ${e.props.map((e,t)=>`<div class="row">${V(`s.props.${t}.kind`,e.kind,D.map(e=>[e,e]))} <label>right ${R(`s.props.${t}.dx`,e.dx)}</label><label>down ${R(`s.props.${t}.dy`,e.dy)}</label><button data-a="rm" data-list="props" data-i="${t}">✕</button></div>`).join(``)}
       <button data-a="add" data-list="props">+ thing</button>
-      ${r===`scene`?`<h3>What happens</h3>${z(`s.lines`,e.lines,6,`Wren: "You came."
+      ${n===`scene`?`<h3>What happens</h3>${z(`s.lines`,e.lines,6,`Wren: "You came."
 Wren looks at the gate and says nothing.`)}`:``}
-      ${r===`fight`?`<h3>Before the fight</h3>${z(`s.intro`,e.intro,2,`Something moves in the dark.`)}
+      ${n===`fight`?`<h3>Before the fight</h3>${z(`s.intro`,e.intro,2,`Something moves in the dark.`)}
         <label>What shows itself ${L(`s.units`,e.units.join(`, `),O.slice(0,6).join(`, `),`csv`)}</label><p class="hint">Any of: ${O.join(`, `)}</p>
         <h3>After it</h3>${z(`s.lines`,e.lines,3,`Wren: "Is it gone?"`)}`:``}
-      ${r===`bring`?`<div class="row"><label>Bring ${V(`s.item`,e.item??`moonleaf`,me.map(e=>[e,t[e].name]))}</label><label>How many ${R(`s.n`,e.n??1)}</label></div>
+      ${n===`bring`?`<div class="row"><label>Bring ${V(`s.item`,e.item??`moonleaf`,me.map(e=>[e,g[e].name]))}</label><label>How many ${R(`s.n`,e.n??1)}</label></div>
         <h3>When you hand it over</h3>${z(`s.lines`,e.lines,3)}`:``}
-      ${r===`choice`?`<label>The question ${L(`s.intro.0`,e.intro[0]??``,`What do you tell Wren?`)}</label>
+      ${n===`choice`?`<label>The question ${L(`s.intro.0`,e.intro[0]??``,`What do you tell Wren?`)}</label>
         ${e.options.map((e,t)=>`<div class="card inner"><div class="row">${L(`s.options.${t}.label`,e.label,`the answer`)} <label>coins ${R(`s.options.${t}.coins`,e.coins)}</label><label>XP ${R(`s.options.${t}.xp`,e.xp)}</label><button data-a="rm" data-list="options" data-i="${t}">✕</button></div>
           ${L(`s.options.${t}.sub`,e.sub,`small print under it`)}${z(`s.options.${t}.lines`,e.lines,2,`what happens if you choose it`)}</div>`).join(``)}
         <button data-a="add" data-list="options">+ answer</button>`:``}
