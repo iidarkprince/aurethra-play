@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./main-Bzs5p7zK.js","./materials-D_vpyl63.js","./mapLibrary-INGYtwIp.js","./terrain-Rhfm58o4.js","./main-mRNvEgGK.css"])))=>i.map(i=>d[i]);
-import{n as e,t}from"./preload-helper-BewMJvLu.js";e().then(()=>t(()=>import(`./main-Bzs5p7zK.js`),__vite__mapDeps([0,1,2,3,4]),import.meta.url));
